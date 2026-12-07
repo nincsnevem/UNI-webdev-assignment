@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Characters – Rick and Morty Wiki</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/characters.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="characters.html">Characters</a></li>
+                <li><a href="random.html">Random</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Characters</h1>
+        <div class="filter">
+            <label for="name">Search by name</label>
+            <input type="search" name="name" id="name-input" placeholder="Name">
+            <br>
+            <label for="gender" id="gender-label">Choose a gender:</label>
+            <select name="gender" id="gender">
+                <option value="">Off</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+            <br>
+            <button class="submit" id="search-button">Search</button>
+        </div>
+        
+  
+        <section class="characters">
+            <section class="character container">
+                <img src="https://media.gq.com/photos/6577b95756b753fcf473be4b/16:9/w_1280,c_limit/AS_RAM_709_RickfendingYourMort-10.png" alt="" class="character thumbnail">
+                <p class="character name">Rick</p>
+                <p class="character description">Lorem ipsum dolor sit, amet consectetur adipisicing elit. </p>
+            </section>
+        </section>  
+        <button class="load-button">Load more</button>
+    </main>
+    <footer>
+        Made by Kosar-Nagy Mark
+    </footer>
+</body>
+</html>
